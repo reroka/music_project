@@ -1,0 +1,14 @@
+service: "service:MusicGenreService"
+labels:
+  owner: music_project
+  stage: ch9_bentoml
+include:
+  - "*.py"
+python:
+  packages:
+    - bentoml
+    - mlflow
+    - scikit-learn
+    - pandas
+    - numpy
+    - pydantic
